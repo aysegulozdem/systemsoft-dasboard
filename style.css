@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+header h1 {
+  text-align: center;
+  color: #e91e63;
+}
+
+#filter {
+  text-align: center;
+  margin: 20px 0;
+}
+
+#filter button {
+  margin: 0 10px;
+  padding: 10px 15px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#filter button:hover {
+  background-color: #388e3c;
+}
+
+.invoice-row {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 10px;
+  margin: 5px auto;
+  border-radius: 6px;
+  max-width: 800px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.invoice-row span {
+  flex: 1;
+  text-align: center;
+}
+
+.invoice-row button {
+  flex: 0.5;
+  padding: 5px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.invoice-row button:hover {
+  background-color: #1976d2;
+}

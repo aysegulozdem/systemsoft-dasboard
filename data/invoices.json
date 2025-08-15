@@ -1,0 +1,6 @@
+[
+  {"id":1, "date":"2025-08-01", "customer":"ABC Ltd.", "amount":1500, "vat":18, "status":"Ödendi"},
+  {"id":2, "date":"2025-08-05", "customer":"XYZ A.Ş.", "amount":500, "vat":8, "status":"Beklemede"},
+  {"id":3, "date":"2025-08-08", "customer":"DEF Ltd.", "amount":200, "vat":1, "status":"Ödendi"},
+  {"id":4, "date":"2025-08-10", "customer":"GHI Ltd.", "amount":800, "vat":18, "status":"Beklemede"}
+]
